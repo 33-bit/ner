@@ -1,0 +1,13 @@
+.gitnexus/
+.claude/
+.pytest_cache/
+.vscode/
+.env
+results/
+CLAUDE.md
+AGENTS.md
+PROJECT_REPORT.md
+REPORT.md
+wandb/
+experiments.docx
+scratch/

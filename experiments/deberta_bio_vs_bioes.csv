@@ -1,0 +1,4 @@
+decoder,bio_test_f1,bioes_test_f1,delta_bioes_minus_bio
+CE,92.17,92.75,0.58
+FL,87.13,91.62,4.49
+CRF,92.64,92.81,0.17

@@ -1,0 +1,33 @@
+experiment_name: roberta_fl_sqrt_alpha
+
+model:
+  backbone: roberta-base
+  decoder: softmax
+  num_labels: 9
+  dropout: 0.1
+
+loss:
+  type: focal
+  focal_gamma: 2.0
+  focal_alpha: [0.365263, 1.851476, 2.235305, 1.780086, 4.421026, 1.891895, 2.471466, 2.565294, 4.425871]
+
+data:
+  dataset: conll2003
+  encoding: bio
+  max_seq_length: 128
+
+training:
+  learning_rate: 3e-05
+  batch_size: 32
+  max_epochs: 10
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  fp16: true
+  early_stopping_patience: 3
+  eval_strategy: epoch
+  seed: 42
+
+logging:
+  output_dir: results/roberta_fl_sqrt_alpha
+  wandb_project: ner-project
+  wandb_run_name: roberta_fl_sqrt_alpha

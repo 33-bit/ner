@@ -1,0 +1,33 @@
+experiment_name: deberta_fl_bioes
+
+model:
+  backbone: microsoft/deberta-v3-base
+  decoder: softmax
+  num_labels: 17
+  dropout: 0.1
+
+loss:
+  type: focal
+  focal_gamma: 2.0
+  focal_alpha: [0.070632, 2.795916, 49.088959, 2.795916, 5.171721, 11.505961, 103.256085, 11.505961, 1.96388, 4.820002, 9.825846, 4.820002, 3.122447, 13.96003, 40.328976, 13.96003, 4.642522]
+
+data:
+  dataset: conll2003
+  encoding: bioes
+  max_seq_length: 128
+
+training:
+  learning_rate: 2e-05
+  batch_size: 32
+  max_epochs: 10
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  fp16: true
+  early_stopping_patience: 3
+  eval_strategy: epoch
+  seed: 42
+
+logging:
+  output_dir: results/deberta_fl_bioes
+  wandb_project: ner-project
+  wandb_run_name: deberta_fl_bioes

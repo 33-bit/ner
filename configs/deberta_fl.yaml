@@ -1,0 +1,33 @@
+experiment_name: deberta_fl
+
+model:
+  backbone: microsoft/deberta-v3-base
+  decoder: softmax
+  num_labels: 9
+  dropout: 0.1
+
+loss:
+  type: focal
+  focal_gamma: 2.0
+  focal_alpha: [0.133417, 3.427963, 4.996589, 3.168705, 19.554499, 3.579268, 6.108141, 6.580732, 19.58836]
+
+data:
+  dataset: conll2003
+  encoding: bio
+  max_seq_length: 128
+
+training:
+  learning_rate: 2e-05
+  batch_size: 32
+  max_epochs: 10
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  fp16: true
+  early_stopping_patience: 3
+  eval_strategy: epoch
+  seed: 42
+
+logging:
+  output_dir: results/deberta_fl
+  wandb_project: ner-project
+  wandb_run_name: deberta_fl

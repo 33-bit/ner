@@ -1,0 +1,33 @@
+experiment_name: deberta_fl_no_alpha_gamma3
+
+model:
+  backbone: microsoft/deberta-v3-base
+  decoder: softmax
+  num_labels: 9
+  dropout: 0.1
+
+loss:
+  type: focal
+  focal_gamma: 3.0
+  focal_alpha: null
+
+data:
+  dataset: conll2003
+  encoding: bio
+  max_seq_length: 128
+
+training:
+  learning_rate: 2e-05
+  batch_size: 32
+  max_epochs: 10
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  fp16: true
+  early_stopping_patience: 3
+  eval_strategy: epoch
+  seed: 42
+
+logging:
+  output_dir: results/deberta_fl_no_alpha_gamma3
+  wandb_project: ner-project
+  wandb_run_name: deberta_fl_no_alpha_gamma3

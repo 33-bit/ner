@@ -1,0 +1,4 @@
+run_name,model,dataset,method,prompt_version,split,n_examples,f1,precision,recall,f1_PER,f1_LOC,f1_ORG,f1_MISC,source_file
+deberta_crf_ontonotes,deberta_crf,ontonotes,baseline,,test,8262,76.08,73.72,78.59,89.83,80.18,68.91,56.54,results/deberta_crf/predictions_ontonotes_test.json
+llm_ontonotes_zero_shot_cx_gpt_5_4_mini_universal_v1,cx/gpt-5.4-mini,ontonotes,zero_shot,universal_v1,test,8262,72.97,73.30,72.64,86.15,81.93,64.44,41.95,results/llm/predictions_ontonotes_zero_shot_cx_gpt_5_4_mini_universal_v1.json
+llm_ontonotes_few_shot_cx_gpt_5_4_mini_universal_v1,cx/gpt-5.4-mini,ontonotes,few_shot,universal_v1,test,8262,74.01,74.43,73.59,86.68,81.83,65.02,47.70,results/llm/predictions_ontonotes_few_shot_cx_gpt_5_4_mini_universal_v1.json

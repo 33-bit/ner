@@ -1,0 +1,4 @@
+run_name,model,dataset,method,prompt_version,split,n_examples,f1,precision,recall,f1_PER,f1_LOC,f1_ORG,f1_MISC,source_file
+deberta_crf_conll2003,deberta_crf,conll2003,baseline,,test,3453,92.64,92.10,93.18,97.64,93.85,91.25,81.83,results/deberta_crf/test_results.json
+llm_conll2003_zero_shot_cx_gpt_5_4_mini_universal_v1,cx/gpt-5.4-mini,conll2003,zero_shot,universal_v1,test,3453,79.64,82.85,76.66,94.76,81.27,72.51,51.42,results/llm/predictions_conll2003_zero_shot_cx_gpt_5_4_mini_universal_v1.json
+llm_conll2003_few_shot_cx_gpt_5_4_mini_universal_v1,cx/gpt-5.4-mini,conll2003,few_shot,universal_v1,test,3453,80.51,82.94,78.22,95.36,80.15,73.55,59.20,results/llm/predictions_conll2003_few_shot_cx_gpt_5_4_mini_universal_v1.json

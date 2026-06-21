@@ -1,0 +1,13 @@
+run_name,entity_type,missed,boundary,type,boundary_type,hallucinated,total
+deberta_crf_conll2003,LOC,11,9,54,20,23,117
+deberta_crf_conll2003,MISC,24,24,55,9,59,171
+deberta_crf_conll2003,ORG,26,18,67,27,42,180
+deberta_crf_conll2003,PER,5,8,26,2,9,50
+llm_conll2003_zero_shot_cx_gpt_5_4_mini_universal_v1,LOC,46,47,59,32,18,202
+llm_conll2003_zero_shot_cx_gpt_5_4_mini_universal_v1,MISC,273,61,34,35,56,459
+llm_conll2003_zero_shot_cx_gpt_5_4_mini_universal_v1,ORG,127,47,406,26,25,631
+llm_conll2003_zero_shot_cx_gpt_5_4_mini_universal_v1,PER,79,19,21,6,4,129
+llm_conll2003_few_shot_cx_gpt_5_4_mini_universal_v1,LOC,33,56,64,23,16,192
+llm_conll2003_few_shot_cx_gpt_5_4_mini_universal_v1,MISC,235,54,32,24,47,392
+llm_conll2003_few_shot_cx_gpt_5_4_mini_universal_v1,ORG,83,38,447,35,21,624
+llm_conll2003_few_shot_cx_gpt_5_4_mini_universal_v1,PER,58,23,20,5,4,110
